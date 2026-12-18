@@ -3,7 +3,7 @@
 Java based console program which is used to manage books,magazines and DVDs. Each Item has unique id therefore loan Details of two items with same name but different type(e.g. Book and movie) will be distinct.
 
 **Kerem Altun**
-[repository](./) · [Source](./src/) · video demo coming soon
+[repository](./) · [Source](./src/) ·
 
 ## How to Start
 
