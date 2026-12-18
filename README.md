@@ -1,16 +1,16 @@
-# library management system
+# Library Management System
 
 Java based console program which is used to manage books,magazines and DVDs. Each Item has unique id therefore loan Details of two items with same name but different type(e.g. Book and movie) will be distinct.
 
 **Kerem Altun**
 [repository](./) · [Source](./src/) · video demo coming soon
 
-## how to start
+## How to Start
 
 Requirements : **jdk 21** and `Java` & `javac` commands on path. 
 Only uses `Java.lang`,`Java.util` and `Java.io` packages. Tested on jdk 21 and jdk 27.
 
-### intellij idea
+### Intellij Idea
 
 Navigate to the project directory containing `README.md` and `src` directory.
 Change project SDK to jdk 21 (**file -> project structure -> project**)
@@ -28,7 +28,7 @@ Java -cp out main
 
 After first execution only second command needs to be executed if nothing is changed.
 
-## sample loan operation
+## Sample Loan Operation
 
 1. Add Item by selecting option **1** and add book by selecting option **1**. Enter values as prompted (`B101`,`North Wind`,`m. Reed` and `412`).
 2. To lend the Item select option **6**. Enter Item id(`B101`) and name of the person.
@@ -49,7 +49,7 @@ Days late will be asked by operator. If you want to return Item without being la
 | Magz | publisher + issue number | 3 TL |
 | dvd | director + duration(minute) | 8 TL |
 
-## Shortcuts and menu items
+## Shortcuts and Menu Items
 
 | key | description |
 | ------------- | ------------------------------------------------------- |
@@ -64,13 +64,13 @@ Days late will be asked by operator. If you want to return Item without being la
 | `C` | toggle color in menu |
 | `/back` | go back without Saving |
 
-## data storage
+## Data Storage
 
 On first Run it creates two files `data/items.txt` to store items and `data/logs.txt` to store transaction logs. These files will be updated after successful completion of operation.
 
 Open this directory in intellij and Terminal. If you have opened src folder as project then you may see your data files at `src/data/`. The data files are not checked in to repo because they can contain sensitive information like user names etc.
 
-## Source explanation
+## Source Explanation
 
 - [model](./src/model/) has libraryitem class and its sub classes(used for calculating late fees)
 - [libraryservice](./src/service/libraryservice.Java) is used for search,catalog update,lending items
